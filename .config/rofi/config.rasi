@@ -1,0 +1,117 @@
+/**
+ * ELEMENTARY DARK GRID (FIXED - NO TRANSPARENCY) 1A1B1C 222425
+ **/
+
+configuration {
+    modi:                        "drun";
+    show-icons:                  true;
+    drun-display-format:         "{name}";
+    font:                        "JetBrainsMono Nerd Font 10";
+    icon-theme:                  "Papirus";
+}
+
+/* GLOBAL COLORS */
+* {
+    background-color:            #1E1E2E;   
+    background-alt:              #2E3031;
+    foreground:                  #FFFFFF;
+    accent:                      #E67E80;
+
+    text-color:                  #FFFFFF;
+}
+
+/* WINDOW */
+window {
+    width:                       700px;
+    border-radius:               12px;
+    padding:                     10px;
+    background-color:            #1A1B1C;
+}
+
+/* MAIN CONTAINER */
+mainbox {
+    spacing:                     0px;
+    children:                    [ "inputbar", "listview" ];
+    background-color:            #1E1E2E;
+}
+
+/* SEARCH BAR */
+inputbar {
+    padding:                     15px;
+    background-color:            #222425;
+    children:                    [ "prompt", "entry" ];
+}
+
+prompt {
+    margin:                      0px 10px 0px 0px;
+    background-color:            #222425;
+    text-color:                  #FFFFFF;
+    content:                     "";
+}
+
+entry {
+    background-color:            #1E1E2E;
+    text-color:                  #FFFFFF;
+    placeholder:                 "Search";
+    placeholder-color:           #AAAAAA;
+}
+
+/* GRID VIEW */
+listview {
+    columns:                     5;
+    lines:                       3;
+    cycle:                       true;
+    dynamic:                     true;
+    scrollbar:                   false;
+    layout:                      vertical;
+    fixed-height:                true;
+
+    spacing:                     15px;
+    padding:                     20px;
+    background-color:            #1A1B1C;
+}
+
+/* ELEMENT BASE */
+element {
+    orientation:                 vertical;
+    padding:                     15px 5px;
+    border-radius:               10px;
+
+    background-color:            #1A1B1C;
+    text-color:                  #FFFFFF;
+}
+
+/* REMOVE ALTERNATE ROW DIFFERENCE */
+element normal.normal {
+    background-color:            #1A1B1C;
+}
+
+element alternate.normal {
+    background-color:            #1A1B1C;
+}
+
+/* SELECTION STATES */
+element selected.normal {
+    background-color:            #2E3031;
+    text-color:                  #FFFFFF;
+}
+
+element selected.active {
+    background-color:            #E67E80;
+    text-color:                  #FFFFFF;
+}
+
+/* ICON */
+element-icon {
+    size:                        48px;
+    horizontal-align:            0.5;
+    background-color:            #1A1B1C;
+}
+
+/* TEXT */
+element-text {
+    horizontal-align:            0.5;
+    vertical-align:              0.5;
+    background-color:            #1A1B1C;
+    text-color:                  #FFFFFF;
+}
